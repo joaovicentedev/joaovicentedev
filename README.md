@@ -1,31 +1,33 @@
-# Hi, I'm Joao Vicente 👋
+# Hi, I'm João Vicente 👋
 
-## AI Engineer 🤖
+**AI Engineer | Machine Learning Researcher**
 
-I build production AI systems.
+I build AI systems with a focus on reliability, scalability, and real-world applications. My interests span applied machine learning, deep learning, and the mathematical foundations of AI.
 
-LLM applications. AI agents. Retrieval-Augmented Generation (RAG). Deep Learning. Research.
+Currently developing production AI systems at **Solinftec / Solix**.
 
-Currently building reliable AI services at **Solinftec/Solix**.
+## Engineering & Research
 
-## What I Work On 🚀
+- LLM applications and agent architectures
+- Retrieval-Augmented Generation (RAG) and information retrieval
+- Scalable AI services and asynchronous systems
+- Natural Language Processing and Named Entity Recognition (NER)
+- Neural architectures and applied machine learning research
 
-- 🧠 LLM-powered applications and agent architecture
-- 🔎 RAG pipelines, embeddings, and vector search
-- ⚡ Fast, reliable Python services
-- 📦 Production delivery with Docker and AWS
+## Tech Stack
 
-## Stack 🛠️
+**AI & ML:** PyTorch, Transformers, OpenAI APIs, scikit-learn
 
-`Python` `FastAPI` `OpenAI APIs` `Qdrant` `FAISS` `Redis` `PyTorch` `Docker` `AWS`
+**Backend & Data:** Python, FastAPI, PostgreSQL, Redis, Kafka, Qdrant
 
-## Background 🎓
+**Infrastructure:** Docker, AWS, Linux
 
-**5+ years** building machine learning and AI solutions.
+## Background
 
-Bachelor's Degree in Computer Engineering.
+- 6+ years of experience in Machine Learning and AI
+- Bachelor's degree in Computer Engineering
+- Research interests in NLP, neural architectures, and mathematical foundations of machine learning
 
-## Contact 📬
+## Connect
 
-- [GitHub](https://github.com/joaovicentedev)
-- [Email](mailto:joaovicentedev@gmail.com)
+[GitHub](https://github.com/joaovicentedev) · [Email](mailto:joaovicentedev@gmail.com)
